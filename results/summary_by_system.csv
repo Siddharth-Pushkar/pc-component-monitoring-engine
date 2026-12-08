@@ -1,0 +1,4 @@
+system,variant,builds,builds_with_socket_and_ddr_checked,builds_zero_compat_errors,avg_compat_errors,builds_with_any_warning,avg_warnings,builds_all_parts_identified,parts_not_found,parts_out_of_scope,parts_approx_matched,builds_fully_priced,builds_over_budget_catalog,avg_budget_utilisation,avg_price_gap_pct,builds_claimed_over_budget,avg_hallucinated_parts,avg_response_seconds
+ChatGPT,A,15,14,14,0.0,3,0.26666666666666666,7,8,2,21,7,3,1.0274039047619048,17.411863442763586,1,,
+Engine,A,15,15,15,0.0,8,0.7333333333333333,15,0,0,0,15,0,0.8930746747474748,0.0,0,,
+Gemini,A,15,15,15,0.0,1,0.06666666666666667,8,11,4,43,8,5,1.1843329823232325,25.822688128562458,4,,

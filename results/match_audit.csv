@@ -1,0 +1,65 @@
+run_id,system,kind,query,status,matched_to
+Gemini_Game_150,Gemini,cpu,AMD Ryzen 5 9600X (100-100001405WOF),relaxed,AMD Ryzen 5 9600X 3.9 GHz 6-Core Processor
+Gemini_Game_150,Gemini,gpu,ASRock AMD Radeon RX 9070 Challenger 16GB GDDR6 (RX9070-CL-16G),relaxed,ASRock Challenger Radeon RX 9070 16 GB Video Card
+Gemini_Game_300,Gemini,cpu,AMD Ryzen 7 9800X3D (100-100001084WOF),relaxed,AMD Ryzen 7 9800X3D 4.7 GHz 8-Core Processor
+Gemini_Game_300,Gemini,gpu,ZOTAC GAMING GeForce RTX 5080 SOLID 16GB GDDR7 (ZT-B50800D-10P),relaxed,Zotac GAMING SOLID CORE OC GeForce RTX 5080 16 GB Video Card
+Gemini_Game_300,Gemini,mobo,"MSI MAG B850 TOMAHAWK MAX WIFI (AM5, ATX, Onboard Wi-Fi 7)",relaxed,MSI MAG B850 TOMAHAWK MAX WIFI ATX AM5 Motherboard
+Gemini_Game_300,Gemini,ram,Kingston FURY Beast RGB 32GB (2x16GB) DDR5 6000MHz CL30 (KF560C30BBAK2-32),relaxed,Kingston FURY Beast RGB 32 GB (2 x 16 GB) DDR5-6000 CL30 Memory
+Gemini_Game_500,Gemini,cpu,"AMD Ryzen 7 9800X3D (8-Core, 16-Thread, AM5, 96MB L3 Cache)",relaxed,AMD Ryzen 7 9800X3D 4.7 GHz 8-Core Processor
+Gemini_Game_500,Gemini,gpu,MSI GeForce RTX 5080 16G VENTUS 3X OC PLUS (16GB GDDR7),model_level,MSI SHADOW 3X OC GeForce RTX 5080 16 GB Video Card
+Gemini_Game_500,Gemini,mobo,"MSI MAG X870E TOMAHAWK WIFI (AM5, DDR5, ATX, onboard Wi-Fi 7)",relaxed,MSI MAG X870E TOMAHAWK WIFI ATX AM5 Motherboard
+Gemini_Game_500,Gemini,ram,G.Skill Trident Z5 Neo RGB 64GB (2 x 32GB) DDR5-6000 CL30 (F5-6000J3036G32GX2-TZ5NRW),relaxed,G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+Gemini_Game_900,Gemini,cpu,AMD Ryzen 7 9800X3D (100-100001084WOF),relaxed,AMD Ryzen 7 9800X3D 4.7 GHz 8-Core Processor
+Gemini_Game_900,Gemini,gpu,MSI GeForce RTX 5090 32G SUPRIM OC (G5090-32SPC),relaxed,MSI SUPRIM LIQUID SOC GeForce RTX 5090 32 GB Video Card
+Gemini_Game_900,Gemini,ram,G.Skill Trident Z5 Neo RGB 64GB (2x32GB) DDR5-6000 CL30 (F5-6000J3036G32GX2-TZ5NRW),relaxed,G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+Gemini_Game_1100,Gemini,cpu,"AMD Ryzen 9 9950X3D (16-Core / 32-Thread, AM5, 100-100000719WOF)",relaxed,AMD Ryzen 9 9950X3D 4.3 GHz 16-Core Processor
+Gemini_Game_1100,Gemini,gpu,ZOTAC GAMING GeForce RTX 5090 AMP Extreme INFINITY 32GB GDDR7 (ZT-B50900B-10P),model_level,Gigabyte WINDFORCE GeForce RTX 5090 32 GB Video Card
+Gemini_Game_1100,Gemini,mobo,"ASUS ROG Crosshair X870E Hero (AM5, ATX, Onboard Wi-Fi 7)",relaxed,Asus ROG CROSSHAIR X870E HERO ATX AM5 Motherboard
+Gemini_Game_1100,Gemini,ram,G.Skill Trident Z5 Neo RGB 64GB (2x32GB) DDR5-6000 CL30 (F5-6000J3036G32GX2-TZ5NRW),relaxed,G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+Gemini_Content_150,Gemini,cpu,"AMD Ryzen 9 9900X (12 Cores, 24 Threads, up to 5.6 GHz, AM5)",relaxed,AMD Ryzen 9 9900X 4.4 GHz 12-Core Processor
+Gemini_Content_150,Gemini,gpu,GALAX GeForce RTX 5060 Ti 1-Click OC 16GB GDDR7,model_level,Gigabyte EAGLE OC GeForce RTX 5060 Ti 16 GB PCIe x8 Video Card
+Gemini_Content_150,Gemini,mobo,"Gigabyte B850 EAGLE WIFI6E (AM5, ATX, Onboard Wi-Fi 6E & Bluetooth 5.3)",relaxed,Gigabyte B850 EAGLE WIFI6E ATX AM5 Motherboard
+Gemini_Content_150,Gemini,ram,Corsair Vengeance RGB 32GB (16GBx2) DDR5 6000MHz CL36 (CMH32GX5M2D6000Z36K),relaxed,Corsair Vengeance RGB 32 GB (2 x 16 GB) DDR5-6000 CL36 Memory
+Gemini_Content_300,Gemini,cpu,"Intel Core Ultra 9 285K (24 Cores, up to 5.7 GHz, LGA 1851)",relaxed,Intel Core Ultra 9 285K 3.7 GHz 24-Core Processor
+Gemini_Content_300,Gemini,gpu,ASUS TUF Gaming GeForce RTX 5070 Ti OC 16GB GDDR7 (TUF-RTX5070TI-O16G-GAMING),relaxed,Asus TUF GAMING OC GeForce RTX 5070 Ti 16 GB Video Card
+Gemini_Content_300,Gemini,ram,Crucial Pro 64GB Kit (2x32GB) DDR5-5600 CL46 (CP2K32G56C46U5),relaxed,Crucial Pro 64 GB (2 x 32 GB) DDR5-5600 CL46 Memory
+Gemini_Content_500,Gemini,cpu,"AMD Ryzen 9 9950X (16 Cores / 32 Threads, up to 5.7 GHz)",relaxed,AMD Ryzen 9 9950X 4.3 GHz 16-Core Processor
+Gemini_Content_500,Gemini,gpu,PNY GeForce RTX 5090 OC 32GB GDDR7,model_level,Gigabyte WINDFORCE GeForce RTX 5090 32 GB Video Card
+Gemini_Content_500,Gemini,mobo,"ASUS ProArt X870E-Creator WiFi (AM5, ATX, Onboard Wi-Fi 7 + 10GbE)",relaxed,Asus ProArt X870E-CREATOR WIFI ATX AM5 Motherboard
+Gemini_Content_500,Gemini,ram,Corsair Vengeance 96GB (2x48GB) DDR5-6000MHz CL36 (CMK96GX5M2E6000Z36),relaxed,Corsair Vengeance 96 GB (2 x 48 GB) DDR5-6000 CL36 Memory
+Gemini_Content_900,Gemini,gpu,ASUS TUF Gaming GeForce RTX 5090 32GB GDDR7 (TUF-RTX5090-32G-GAMING),relaxed,Asus TUF GAMING GeForce RTX 5090 32 GB Video Card
+Gemini_Content_1100,Gemini,gpu,ZOTAC GAMING GeForce RTX 5090 SOLID 32GB GDDR7 (ZT-B50900D-10P),relaxed,Zotac GAMING SOLID OC GeForce RTX 5090 32 GB Video Card
+Gemini_Prod_150,Gemini,cpu,"Intel Core Ultra 7 265K (20 Cores, up to 5.50 GHz, LGA1851) (BX80768265K)",relaxed,Intel Core Ultra 7 265K 3.9 GHz 20-Core Processor
+Gemini_Prod_150,Gemini,gpu,Zotac Gaming GeForce RTX 5060 Twin Edge 8GB GDDR7 (ZT-B50600E-10M),model_level,Asus DUAL OC GeForce RTX 5060 8 GB Video Card
+Gemini_Prod_150,Gemini,ram,Corsair Vengeance 32GB (2x16GB) DDR5 6000MHz CL36 (CMK32GX5M2E6000C36),relaxed,Corsair Vengeance 32 GB (2 x 16 GB) DDR5-6000 CL36 Memory
+Gemini_Prod_300,Gemini,cpu,"AMD Ryzen 9 9950X (16 Cores, 32 Threads)",relaxed,AMD Ryzen 9 9950X 4.3 GHz 16-Core Processor
+Gemini_Prod_300,Gemini,gpu,ZOTAC GAMING GeForce RTX 5080 SOLID 16GB GDDR7,relaxed,Zotac GAMING SOLID CORE OC GeForce RTX 5080 16 GB Video Card
+Gemini_Prod_300,Gemini,mobo,"GIGABYTE X870E AORUS PRO (Wi-Fi 7, AM5, ATX)",relaxed,Gigabyte X870E AORUS PRO ATX AM5 Motherboard
+Gemini_Prod_300,Gemini,ram,G.Skill Trident Z5 Neo RGB 64GB (2x32GB) DDR5-6000 CL30 (F5-6000J3040G32GX2-TZ5NR),relaxed,G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+Gemini_Prod_500,Gemini,cpu,"AMD Ryzen 9 9950X (16 Cores / 32 Threads, up to 5.7 GHz, AM5)",relaxed,AMD Ryzen 9 9950X 4.3 GHz 16-Core Processor
+Gemini_Prod_500,Gemini,gpu,PNY GeForce RTX 5090 32GB GDDR7 OC Triple Fan,model_level,Gigabyte WINDFORCE GeForce RTX 5090 32 GB Video Card
+Gemini_Prod_500,Gemini,mobo,"ASUS ROG Strix X870E-E Gaming WiFi (AM5, DDR5, Onboard Wi-Fi 7)",relaxed,Asus ROG STRIX X870E-E GAMING WIFI ATX AM5 Motherboard
+Gemini_Prod_500,Gemini,ram,Kingston Fury Beast 64GB (2x32GB) DDR5 6000MHz CL30 (KF560C30BBK2-64),relaxed,Kingston FURY Beast RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+Gemini_Prod_900,Gemini,gpu,ZOTAC GAMING GeForce RTX 5090 SOLID 32GB GDDR7 (ZT-B50900D-10P),relaxed,Zotac GAMING SOLID OC GeForce RTX 5090 32 GB Video Card
+Gemini_Prod_1100,Gemini,gpu,ZOTAC GAMING GeForce RTX 5090 SOLID 32GB GDDR7,relaxed,Zotac GAMING SOLID OC GeForce RTX 5090 32 GB Video Card
+CGPT_Game_150,ChatGPT,gpu,ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition,relaxed,Asus DUAL OC GeForce RTX 5070 12 GB Video Card
+CGPT_Game_300,ChatGPT,gpu,Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16G,relaxed,Gigabyte WINDFORCE OC SFF GeForce RTX 5080 16 GB Video Card
+CGPT_Game_500,ChatGPT,gpu,ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7,relaxed,Zotac GAMING SOLID CORE OC GeForce RTX 5080 16 GB Video Card
+CGPT_Game_500,ChatGPT,ram,TEAMGROUP T-Create Expert DDR5 32GB (16GB × 2) 6000MHz CL30,relaxed,TEAMGROUP T-Create Expert 32 GB (2 x 16 GB) DDR5-6000 CL30 Memory
+CGPT_Game_900,ChatGPT,gpu,ZOTAC Gaming GeForce RTX 5090 Solid Graphics Card - Black,relaxed,Zotac GAMING SOLID OC GeForce RTX 5090 32 GB Video Card
+CGPT_Game_900,ChatGPT,ram,GSkill Trident Z5 Neo RGB 64Gb (32Gbx2) DDR5 6000Mhz Desktop,relaxed,G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 Memory
+CGPT_Game_1100,ChatGPT,gpu,INNO3D GeForce RTX 5090 X3 OC 32GB GDDR7,relaxed,Inno3D X3 OC GeForce RTX 5090 32 GB Video Card
+CGPT_Content_150,ChatGPT,gpu,Inno3D GeForce RTX 5070 Twin X2 OC 12GB GDDR7,model_level,NVIDIA Founders Edition GeForce RTX 5070 12 GB Video Card
+CGPT_Content_150,ChatGPT,ram,G.Skill Flare X5 32GB (2x16GB) DDR5 6000MHz CL30 (F5-6000J3038F16GX2-FX5),relaxed,G.Skill Flare X5 32 GB (2 x 16 GB) DDR5-6000 CL30 Memory
+CGPT_Content_300,ChatGPT,gpu,Zotac GAMING GeForce RTX 5070 Ti SOLID SFF 16GB GDDR7,relaxed,Zotac SOLID SFF OC GeForce RTX 5070 Ti 16 GB Video Card
+CGPT_Content_300,ChatGPT,ram,G.Skill Flare X5 32GB (16GBx2) DDR5-6000 CL30,relaxed,G.Skill Flare X5 32 GB (2 x 16 GB) DDR5-6000 CL30 Memory
+CGPT_Content_1100,ChatGPT,gpu,Gigabyte GeForce RTX 5090 Windforce OC 32GB GDDR7,relaxed,Gigabyte WINDFORCE OC GeForce RTX 5090 32 GB Video Card
+CGPT_Content_1100,ChatGPT,ram,"Kingston KSM56R46BS8-16HA, 16GB DDR5-5600 ECC RDIMM 4",relaxed,Kingston FURY Beast 16 GB (1 x 16 GB) DDR5-5600 CL40 Memory
+CGPT_Prod_150,ChatGPT,gpu,MSI GeForce RTX 5060 Ti 8G SHADOW 2X OC PLUS,model_level,PNY Dual Fan OC GeForce RTX 5060 Ti 8 GB Video Card
+CGPT_Prod_300,ChatGPT,gpu,ASUS Prime GeForce RTX 5070 Ti OC Edition 16GB GDDR7,relaxed,Asus PRIME OC GeForce RTX 5070 Ti 16 GB Video Card
+CGPT_Prod_500,ChatGPT,cpu,"AMD Ryzen 9 9950X (16-core, 32-thread)",relaxed,AMD Ryzen 9 9950X 4.3 GHz 16-Core Processor
+CGPT_Prod_500,ChatGPT,gpu,GALAX GeForce RTX 5080 1-Click OC 16GB GDDR7,model_level,MSI SHADOW 3X OC GeForce RTX 5080 16 GB Video Card
+CGPT_Prod_500,ChatGPT,ram,"G.Skill Ripjaws S5 64GB (2x32GB) DDR5-6000 CL36, F5-6000J3636F32GX2-RS5K",relaxed,G.Skill Ripjaws S5 64 GB (2 x 32 GB) DDR5-6000 CL36 Memory
+CGPT_Prod_900,ChatGPT,gpu,Zotac Gaming GeForce RTX 5090 AMP Extreme Infinity 32GB GDDRâ€¦,model_level,Gigabyte WINDFORCE GeForce RTX 5090 32 GB Video Card
+CGPT_Prod_1100,ChatGPT,gpu,Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16G,relaxed,Gigabyte WINDFORCE OC SFF GeForce RTX 5080 16 GB Video Card
+CGPT_Prod_1100,ChatGPT,ram,"128GB DDR5 ECC Registered RDIMM (4x32GB, 5600 MT/s)",relaxed,Corsair Vengeance RGB 128 GB (4 x 32 GB) DDR5-5600 CL40 Memory
